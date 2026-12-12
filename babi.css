@@ -406,13 +406,13 @@
 
     position: fixed;
 
-    left: -12%;
+    left: 1.5rem;;
 
     top: 40%;
 
     transform: translateY(-50%) rotate(-90deg);
 
-    transform-origin: right center;
+    transform-origin: left center;;
 
     z-index: var(--z-ui);
 
@@ -436,12 +436,11 @@
 
 }
 
-} 
 #right-text {
 
     position: fixed;
 
-    right: 5%;
+    right: 1.5rem;;
 
     top: 65%;
 
@@ -459,6 +458,7 @@
 
     text-transform: uppercase;
 
+}
 }
 @layer cards {
 
